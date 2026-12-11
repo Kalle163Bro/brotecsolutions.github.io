@@ -1,17 +1,19 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.16",
-  "published_at": "2026-12-11T11:19:28Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.16/taryo-coolcook-rock2a-v8.18.16.zip",
-  "sha256": "0b39f9f54472ef9ac04ed95c2d5657f79db98285746682b22586143f4d4d2583",
-  "size_bytes": 354373,
+  "version": "8.18.17",
+  "published_at": "2026-12-11T11:32:06Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.17/taryo-coolcook-rock2a-v8.18.17.zip",
+  "sha256": "c34a90ed939b5d9de033be0aa5de3f8c9821f267da82709fc2b7758fbc99d3a6",
+  "size_bytes": 356408,
   "mandatory": false,
   "release_notes": [
-    "Eigenständige Kalibrierdatei data/calibration.json mit Factory-Vorlage und automatischer Migration älterer Werte.",
-    "Support-Passwortprüfung vollständig lokal und offline; beim Verlassen erneute Anmeldung erforderlich.",
-    "Laufende Kalibrierung wird beim Verlassen abgebrochen; IONOS-Verbindung unverändert."
+    "Supportseite mit größeren Schriften, Messwertkarten und Bedienelementen.",
+    "Service-Passwort nur Ziffern, verdeckte Eingabe über Ziffernblock.",
+    "Je Messschritt eine geeichte Referenztemperatur; Rohwerte werden beim Bestätigen automatisch erfasst.",
+    "Kalibrierdatei, Schutzlogik und IONOS-Verbindung unverändert."
   ]
 }
+
 
 
