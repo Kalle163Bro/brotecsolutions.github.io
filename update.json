@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.19",
-  "published_at": "2026-12-11T12:47:51Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.19/taryo-coolcook-rock2a-v8.18.19.zip",
-  "sha256": "eb0da99b53cbd43884d204cd128b6cf03c48107c1c62690c0c066633d72942b1",
-  "size_bytes": 345078,
+  "version": "8.18.21",
+  "published_at": "2026-12-11T13:02:55Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.21/taryo-coolcook-rock2a-v8.18.21.zip",
+  "sha256": "dd469e359571aa7db054d6ff79a73c21991e264b2e397c1d9d388dc1b1abad2a",
+  "size_bytes": 379495,
   "mandatory": false,
   "release_notes": [
-    "Animierter lokaler Start-Splash mit neuem TARYO-Logo und Produktname Chill2Heat; automatische Weiterleitung in die App.",
-    "Sichtbarer Produktname im Kiosk auf Chill2Heat umgestellt; Startlogo/Startseiten-Logo aktualisiert.",
-    "Kalibrier-Stabilität auf < 0,5 K / 30 s gelockert und Temperatur-Lowpass stärker geglättet."
+    "Linux-Startmeldungen per Quiet Boot unterdrückt; animierter Chill2Heat-Plymouth-Bootsplash bei unterstütztem Radxa OS.",
+    "Schwarzer Desktop-Hintergrund, GDM-Logo bei unterstützter Konfiguration ausgeblendet und Kiosk-Autostart ohne zusätzliche Verzögerung.",
+    "Bootparameter werden gesichert; Bootloader, Kalibrierung, Regelung und MQTT unverändert. Neustart erforderlich."
   ]
 }
+
 
 
 
