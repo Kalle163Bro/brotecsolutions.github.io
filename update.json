@@ -1,16 +1,14 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.30",
-  "published_at": "2026-12-11T16:09:47Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.30/taryo-coolcook-rock2a-v8.18.30.zip",
-  "sha256": "49422f3bcd1908ced4cbb3fbcce5b7d60051aa92ae164dd82ad0017329df34d7",
-  "size_bytes": 427233,
+  "version": "8.18.31",
+  "published_at": "2026-12-11T17:36:23Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.31/taryo-coolcook-rock2a-v8.18.31.zip",
+  "sha256": "daf9ebc093505ed18f6e3f51afda6739cb268dce138ec853fada9b1a60dd09b0",
+  "size_bytes": 433857,
   "mandatory": false,
   "release_notes": [
-    "WLAN- und SIM-PIN-Desktopdialoge des Kiosk-Benutzers nach Neustart gesperrt; NetworkManager und ModemManager bleiben aktiv.",
-    "Netzwerk-Applets und Desktop-Banner stumm; Zugangsdaten weiterhin über Chill2Heat.",
-    "Einmalige 30-GB-SD-Vorbereitung aus v8.18.29 beibehalten."
+    "Lokaler USB-Export des Radxa-Systemprofils für eine spätere Neuinstallation; Vorabaufnahme vor der Systemänderung."
   ]
 }
 
