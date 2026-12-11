@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.27",
-  "published_at": "2026-12-11T14:46:04Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.27/taryo-coolcook-rock2a-v8.18.27.zip",
-  "sha256": "dce698a91d179db453f90aaa4a41f55b628b3e81e91bdd62b29035cf3b671e51",
-  "size_bytes": 394727,
+  "version": "8.18.29",
+  "published_at": "2026-12-11T15:59:25Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.29/taryo-coolcook-rock2a-v8.18.29.zip",
+  "sha256": "857b46826146394d2dc81e216dd50cf025c7c78933a24315851ae6a7661a9293",
+  "size_bytes": 409880,
   "mandatory": false,
   "release_notes": [
-    "Unabhängige Heizungsfreigabe bei TH1/TH2-Sensorfehlern; gemeinsame Meldung nach 90 s nur bei beiden fehlerhaften Heizungsfühlern.",
-    "Kalibrierung auch mit nur einem Heizungsfühler möglich; Übertemperaturschutz 175/170 °C unverändert."
+    "Automatische einmalige SD-Verkleinerung auf 30 GB beim nächsten Start nach dem Update, ohne Terminal.",
+    "SD-Status im Updatebereich; Vorprüfungen, kein erzwungener Neustart."
   ]
 }
-
 
 
 
