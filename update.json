@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.29",
-  "published_at": "2026-12-11T15:59:25Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.29/taryo-coolcook-rock2a-v8.18.29.zip",
-  "sha256": "857b46826146394d2dc81e216dd50cf025c7c78933a24315851ae6a7661a9293",
-  "size_bytes": 409880,
+  "version": "8.18.30",
+  "published_at": "2026-12-11T16:09:47Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.30/taryo-coolcook-rock2a-v8.18.30.zip",
+  "sha256": "49422f3bcd1908ced4cbb3fbcce5b7d60051aa92ae164dd82ad0017329df34d7",
+  "size_bytes": 427233,
   "mandatory": false,
   "release_notes": [
-    "Automatische einmalige SD-Verkleinerung auf 30 GB beim nächsten Start nach dem Update, ohne Terminal.",
-    "SD-Status im Updatebereich; Vorprüfungen, kein erzwungener Neustart."
+    "WLAN- und SIM-PIN-Desktopdialoge des Kiosk-Benutzers nach Neustart gesperrt; NetworkManager und ModemManager bleiben aktiv.",
+    "Netzwerk-Applets und Desktop-Banner stumm; Zugangsdaten weiterhin über Chill2Heat.",
+    "Einmalige 30-GB-SD-Vorbereitung aus v8.18.29 beibehalten."
   ]
 }
 
