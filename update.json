@@ -1,16 +1,15 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.26",
-  "published_at": "2026-12-11T14:16:40Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.26/taryo-coolcook-rock2a-v8.18.26.zip",
-  "sha256": "010a8aed8b336edbaa15679ed09070cbfbac6674379c719910878cce1455308a",
-  "size_bytes": 392639,
+  "version": "8.18.27",
+  "published_at": "2026-12-11T14:46:04Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.27/taryo-coolcook-rock2a-v8.18.27.zip",
+  "sha256": "dce698a91d179db453f90aaa4a41f55b628b3e81e91bdd62b29035cf3b671e51",
+  "size_bytes": 394727,
   "mandatory": false,
   "release_notes": [
-    "Fühlerwarnung bei TL > TR + 5 K, automatischer Warmhalten-Button.",
-    "Heizungsabschaltung 175 °C, Wiederfreigabe 170 °C.",
-    "Bootreparatur mit Plymouth-Initramfs-Prüfung, GDM-Logo und Diagnoseprotokoll."
+    "Unabhängige Heizungsfreigabe bei TH1/TH2-Sensorfehlern; gemeinsame Meldung nach 90 s nur bei beiden fehlerhaften Heizungsfühlern.",
+    "Kalibrierung auch mit nur einem Heizungsfühler möglich; Übertemperaturschutz 175/170 °C unverändert."
   ]
 }
 
