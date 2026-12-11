@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.21",
-  "published_at": "2026-12-11T13:02:55Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.21/taryo-coolcook-rock2a-v8.18.21.zip",
-  "sha256": "dd469e359571aa7db054d6ff79a73c21991e264b2e397c1d9d388dc1b1abad2a",
-  "size_bytes": 379495,
+  "version": "8.18.24",
+  "published_at": "2026-12-11T13:24:42Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.24/taryo-coolcook-rock2a-v8.18.24.zip",
+  "sha256": "7e917152e56e1a36c453a5b312494674c385c777b45b4d54c02cd08fe0a529d1",
+  "size_bytes": 387170,
   "mandatory": false,
   "release_notes": [
-    "Linux-Startmeldungen per Quiet Boot unterdrückt; animierter Chill2Heat-Plymouth-Bootsplash bei unterstütztem Radxa OS.",
-    "Schwarzer Desktop-Hintergrund, GDM-Logo bei unterstützter Konfiguration ausgeblendet und Kiosk-Autostart ohne zusätzliche Verzögerung.",
-    "Bootparameter werden gesichert; Bootloader, Kalibrierung, Regelung und MQTT unverändert. Neustart erforderlich."
+    "Neue Serverdomain abc.brotecsolutions.de: HTTPS-Aktivierung und MQTT/mTLS auf Port 8883.",
+    "Automatische Endpunktmigration auch für aktivierte Geräte; Schlüssel, Zertifikate, Geräte-ID und MQTT-Topics bleiben erhalten.",
+    "LTE/APN, Kalibrierung, Bootscreen und Schutzfunktionen unverändert."
   ]
 }
 
