@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.24",
-  "published_at": "2026-12-11T13:24:42Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.24/taryo-coolcook-rock2a-v8.18.24.zip",
-  "sha256": "7e917152e56e1a36c453a5b312494674c385c777b45b4d54c02cd08fe0a529d1",
-  "size_bytes": 387170,
+  "version": "8.18.26",
+  "published_at": "2026-12-11T14:16:40Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.26/taryo-coolcook-rock2a-v8.18.26.zip",
+  "sha256": "010a8aed8b336edbaa15679ed09070cbfbac6674379c719910878cce1455308a",
+  "size_bytes": 392639,
   "mandatory": false,
   "release_notes": [
-    "Neue Serverdomain abc.brotecsolutions.de: HTTPS-Aktivierung und MQTT/mTLS auf Port 8883.",
-    "Automatische Endpunktmigration auch für aktivierte Geräte; Schlüssel, Zertifikate, Geräte-ID und MQTT-Topics bleiben erhalten.",
-    "LTE/APN, Kalibrierung, Bootscreen und Schutzfunktionen unverändert."
+    "Fühlerwarnung bei TL > TR + 5 K, automatischer Warmhalten-Button.",
+    "Heizungsabschaltung 175 °C, Wiederfreigabe 170 °C.",
+    "Bootreparatur mit Plymouth-Initramfs-Prüfung, GDM-Logo und Diagnoseprotokoll."
   ]
 }
 
