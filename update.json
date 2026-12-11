@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.17",
-  "published_at": "2026-12-11T11:32:06Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.17/taryo-coolcook-rock2a-v8.18.17.zip",
-  "sha256": "c34a90ed939b5d9de033be0aa5de3f8c9821f267da82709fc2b7758fbc99d3a6",
-  "size_bytes": 356408,
+  "version": "8.18.18",
+  "published_at": "2026-12-11T12:15:59Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.18/taryo-coolcook-rock2a-v8.18.18.zip",
+  "sha256": "ebc6c9d4a003b3754b300bb7778606760ff24c61036bcf4dc070073eea8d4087",
+  "size_bytes": 359713,
   "mandatory": false,
   "release_notes": [
-    "Supportseite mit größeren Schriften, Messwertkarten und Bedienelementen.",
-    "Service-Passwort nur Ziffern, verdeckte Eingabe über Ziffernblock.",
-    "Je Messschritt eine geeichte Referenztemperatur; Rohwerte werden beim Bestätigen automatisch erfasst.",
-    "Kalibrierdatei, Schutzlogik und IONOS-Verbindung unverändert."
+    "Messpunkt-Speicherbutton bedienbar; konkrete Anzeige der Stabilitäts- und Freigabegründe.",
+    "Speicherklicks werden auch während Statusabfragen bearbeitet; Touch-Tastatureingabe zuverlässig übernommen.",
+    "Kalibrierdatei, Stabilitätsprüfung, Schutzfunktionen und MQTT unverändert."
   ]
 }
 
