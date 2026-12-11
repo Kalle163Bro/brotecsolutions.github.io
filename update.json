@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.9",
-  "published_at": "2026-10-16T13:16:37Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.9/taryo-coolcook-rock2a-v8.18.9.zip",
-  "sha256": "858c6000841196e06d922d966bfc1345a17a673c6882d751b84b99a33f4f79af",
-  "size_bytes": 326497,
+  "version": "8.18.11",
+  "published_at": "2026-12-11T09:40:06Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.11/taryo-coolcook-rock2a-v8.18.11.zip",
+  "sha256": "0479cc1ff606be411041aa495bbfad61efb2b6a81dd8b2e354f68924ca942dcf",
+  "size_bytes": 326898,
   "mandatory": false,
   "release_notes": [
-    "Factory-Clone-Erkennung verwendet bevorzugt den eindeutigen Rockchip-OTP/CPU-Hardwarefingerprint statt nur die Ethernet-MAC.",
-    "Bei einem neuen Clone werden Geräte-ID, MQTT-Aktivierung, Zertifikate und Betriebsdaten neu erzeugt.",
-    "Übernommene WLAN- und Mobilfunkprofile sowie NetworkManager-Secrets werden auf einem Clone entfernt; Ethernet und Maschinenkonfiguration bleiben erhalten.",
-    "Factory-Master wird bei normalen Updates nicht mehr überschrieben.",
-    "Neue Befehle --prepare-master und --force-new-device für sichere Master-Erstellung und Reparatur bereits geklonter Geräte."
+    "TH1 und TH2: Software-Abschaltung bei 170 °C, Wiederfreigabe bei 165 °C (5 K Hysterese).",
+    "Ethernet wird für NTP direkt erkannt, unabhängig von WLAN/LTE/Offline-Modus. RTC- und Kiosk-Korrekturen bleiben enthalten."
   ]
 }
+
