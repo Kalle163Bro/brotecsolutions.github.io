@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.14",
-  "published_at": "2026-12-11T10:39:39Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.14/taryo-coolcook-rock2a-v8.18.14.zip",
-  "sha256": "add78b4ef18417b1aaf7545e4a1db5dea8c99ddd5fe2530b84fadcbb40a36944",
-  "size_bytes": 329839,
+  "version": "8.18.16",
+  "published_at": "2026-12-11T11:19:28Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.16/taryo-coolcook-rock2a-v8.18.16.zip",
+  "sha256": "0b39f9f54472ef9ac04ed95c2d5657f79db98285746682b22586143f4d4d2583",
+  "size_bytes": 354373,
   "mandatory": false,
   "release_notes": [
-    "Basis v8.18.12: HUB-Umzug aus v8.18.13 nicht enthalten; IONOS-Adressen unverändert.",
-    "Kerntemperaturfühler-Warnung: 1 Hz, 30 s Einschwingzeit, drei Prüfregeln (vergessen, herausgerutscht, herausgeglitten).",
-    "Warnung quittierungsfrei, Rücksetzung bei Türöffnung oder Programmende; keine Änderung an Heizregelung oder Sicherheitslauf."
+    "Eigenständige Kalibrierdatei data/calibration.json mit Factory-Vorlage und automatischer Migration älterer Werte.",
+    "Support-Passwortprüfung vollständig lokal und offline; beim Verlassen erneute Anmeldung erforderlich.",
+    "Laufende Kalibrierung wird beim Verlassen abgebrochen; IONOS-Verbindung unverändert."
   ]
 }
+
 
