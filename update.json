@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.18",
-  "published_at": "2026-12-11T12:15:59Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.18/taryo-coolcook-rock2a-v8.18.18.zip",
-  "sha256": "ebc6c9d4a003b3754b300bb7778606760ff24c61036bcf4dc070073eea8d4087",
-  "size_bytes": 359713,
+  "version": "8.18.19",
+  "published_at": "2026-12-11T12:47:51Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.19/taryo-coolcook-rock2a-v8.18.19.zip",
+  "sha256": "eb0da99b53cbd43884d204cd128b6cf03c48107c1c62690c0c066633d72942b1",
+  "size_bytes": 345078,
   "mandatory": false,
   "release_notes": [
-    "Messpunkt-Speicherbutton bedienbar; konkrete Anzeige der Stabilitäts- und Freigabegründe.",
-    "Speicherklicks werden auch während Statusabfragen bearbeitet; Touch-Tastatureingabe zuverlässig übernommen.",
-    "Kalibrierdatei, Stabilitätsprüfung, Schutzfunktionen und MQTT unverändert."
+    "Animierter lokaler Start-Splash mit neuem TARYO-Logo und Produktname Chill2Heat; automatische Weiterleitung in die App.",
+    "Sichtbarer Produktname im Kiosk auf Chill2Heat umgestellt; Startlogo/Startseiten-Logo aktualisiert.",
+    "Kalibrier-Stabilität auf < 0,5 K / 30 s gelockert und Temperatur-Lowpass stärker geglättet."
   ]
 }
 
