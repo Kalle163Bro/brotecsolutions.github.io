@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.11",
-  "published_at": "2026-12-11T09:40:06Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.11/taryo-coolcook-rock2a-v8.18.11.zip",
-  "sha256": "0479cc1ff606be411041aa495bbfad61efb2b6a81dd8b2e354f68924ca942dcf",
-  "size_bytes": 326898,
+  "version": "8.18.12",
+  "published_at": "2026-12-11T10:05:47Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.12/taryo-coolcook-rock2a-v8.18.12.zip",
+  "sha256": "ab82452e2cb15e75a7fa31aecf75692f7eb07eaa4e6a6844f2c82607dd854ca0",
+  "size_bytes": 334555,
   "mandatory": false,
   "release_notes": [
-    "TH1 und TH2: Software-Abschaltung bei 170 °C, Wiederfreigabe bei 165 °C (5 K Hysterese).",
-    "Ethernet wird für NTP direkt erkannt, unabhängig von WLAN/LTE/Offline-Modus. RTC- und Kiosk-Korrekturen bleiben enthalten."
+    "RTC/NTP ohne Prozessmeldungen; automatische RTC-Wiederholung im Hintergrund, Linux-RTC-Treiber berücksichtigt.",
+    "CSV-Export mit großem Touch-Kalender, vollständigem anklickbaren Datumsfeld und deutschem Datumsformat TT.MM.JJJJ.",
+    "Heizgrenzen 170/165 °C, Ethernet-Zeitsynchronisation, Klon- und Kiosk-Korrekturen bleiben enthalten."
   ]
 }
 
