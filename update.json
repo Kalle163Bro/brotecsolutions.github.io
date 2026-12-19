@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "product": "taryo-coolcook-rock2a",
-  "version": "8.18.31",
-  "published_at": "2026-12-11T17:36:23Z",
-  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.31/taryo-coolcook-rock2a-v8.18.31.zip",
-  "sha256": "daf9ebc093505ed18f6e3f51afda6739cb268dce138ec853fada9b1a60dd09b0",
-  "size_bytes": 433857,
+  "version": "8.18.32",
+  "published_at": "2026-12-19T13:43:37Z",
+  "download_url": "https://github.com/Kalle163Bro/brotecsolutions.github.io/releases/download/v8.18.32/taryo-coolcook-rock2a-v8.18.32.zip",
+  "sha256": "362158bfeb773e25ffdd6d62cd241641520d2e25fca4402eb2a08c67deb38a55",
+  "size_bytes": 437627,
   "mandatory": false,
   "release_notes": [
-    "Lokaler USB-Export des Radxa-Systemprofils für eine spätere Neuinstallation; Vorabaufnahme vor der Systemänderung."
+    "Manuelles Kühlen ohne 24-Stunden-Abschaltung und ohne zugehörige Meldung.",
+    "Lebensmittelfühlerfehler nur beim Heizprogramm mit aktiver Lebensmittelregelung oder bei Kalibrierung."
   ]
 }
 
